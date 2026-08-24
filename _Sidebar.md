@@ -1,1 +1,1 @@
-https://github.com/naniscomm-hub/naniscommunication.wiki.git
+https://github.com/naniscommunication.wiki
